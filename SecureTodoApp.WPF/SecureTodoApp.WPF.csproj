@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SecureTodoApp.Core\SecureTodoApp.Core.csproj" />
+    <ProjectReference Include="..\SecureTodoApp.Data\SecureTodoApp.Data.csproj" />
+    <ProjectReference Include="..\SecureTodoApp.Services\SecureTodoApp.Services.csproj" />
+  </ItemGroup>
+
+</Project>
